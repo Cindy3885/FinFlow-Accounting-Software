@@ -105,31 +105,6 @@ The product idea, requirements and direction come from Cindy Swigelaar. The code
 
 No online service can promise perfect security. Choose a long, unique password, keep your own backups using **Settings > Download my data**, and report anything suspicious.
 
----
-
-## Run it on your own computer
-
-You need [Node.js](https://nodejs.org) 22.13 or newer.
-
-```bash
-npm run dev     # runs the app locally with a local SQLite file
-npm test        # runs the 70 automated tests
-```
-
-The local copy is for trying FinFlow out. Keep real business records on your hosted copy.
-
-## Put your own copy online (free)
-
-1. Create a free Cloudflare account (no credit card needed) and a free GitHub account.
-2. In Cloudflare, create a D1 database called `finflow` and put its ID in `wrangler.toml`.
-3. Apply the SQL files in the `migrations/` folder in order (`0001` to `0005`).
-4. Deploy with `npx wrangler deploy`, or connect this repository in Cloudflare so it deploys from GitHub.
-
-A step-by-step guide for beginners is in [`docs/DEPLOY.md`](docs/DEPLOY.md). Windows users can also double-click `Deploy FinFlow.bat` after installing Node.js.
-
-### Free plan limits
-
-The free Cloudflare plan allows 100,000 requests a day, and for the database 5 million rows read and 100,000 rows written a day. This is plenty for a small business. If a limit is ever reached, the app pauses until the next day. It never charges you. Check Cloudflare's current limits before relying on these figures.
 
 ---
 
