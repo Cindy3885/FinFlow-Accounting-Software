@@ -88,8 +88,6 @@ FinFlow was designed and built step by step in milestones, with testing at each 
 | 6 | Banking, reconciliation, Profit & Loss, Balance Sheet, ageing |
 | 7 | Tax & SARS guidance, Help & Training, data download, polish |
 
-The product idea, requirements and direction come from Cindy Swigelaar. The code was written with the help of an AI assistant (Claude, by Anthropic), working from her detailed brief and checking each milestone with automated tests and real browser tests.
-
 ---
 
 ## Security and connection
