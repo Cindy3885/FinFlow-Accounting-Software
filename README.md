@@ -16,7 +16,6 @@ FinFlow starts from the opposite idea:
 
 - **You should not need to know accounting to keep proper books.** FinFlow does the accounting behind the scenes and speaks plain language.
 - **You should always know what to do next.** The dashboard's "What's Next?" shows one clear task at a time, based on your real records.
-- **It should be free.** No subscription, no credit card, no hidden paid services.
 - **It should work on a phone.** Big buttons, simple lists and no sideways scrolling.
 - **It should teach as you go.** Short lessons and a plain-language glossary are built in.
 
@@ -37,7 +36,7 @@ It is made for sole proprietors, freelancers, tradespeople, shops, startups and 
 | **Switch to FinFlow** | Move over from Sage, Xero, QuickBooks, Zoho, Excel or Google Sheets using CSV files. |
 | **Tax & SARS guidance** | Shows which returns may apply to you (VAT201, ITR12, ITR14, IRP6, EMP201, EMP501), keeps a deadline calendar, reminds you inside the app, and walks you through each return step by step. |
 | **Help & Training** | 12 short lessons and a glossary written for beginners. |
-| **Connected apps** | A secure connection for TradeFlow, StudioFlow and other apps, with duplicate protection. |
+| **Connected apps** | A secure connection for TradeFlow & StudioFlow (still in development), amongst other apps, with duplicate protection. |
 | **Download my data** | A full backup (JSON) and a journal export (CSV) whenever you want one. |
 
 ### A note on tax
