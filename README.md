@@ -118,7 +118,6 @@ docs/          architecture, integration standard, tax guide, deployment guide
 test/          automated tests
 ```
 
-More detail: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), [`docs/INTEGRATION-STANDARD.md`](docs/INTEGRATION-STANDARD.md), [`docs/TAX-AND-SARS.md`](docs/TAX-AND-SARS.md).
 
 ---
 
