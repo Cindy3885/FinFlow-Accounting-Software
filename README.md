@@ -128,6 +128,33 @@ test/          automated tests
 - Credit left over when a customer overpays is kept "on account" but is not applied automatically to their next invoice yet.
 - Only CSV files are imported, not XLSX.
 
+---
+
+## Screenshots
+
+![FinFlow Screenshot 1](https://raw.githubusercontent.com/Cindy3885/FinFlow-Accounting-Software/main/FF1.png)
+
+![FinFlow Screenshot 2](https://raw.githubusercontent.com/Cindy3885/FinFlow-Accounting-Software/main/FF2.png)
+
+![FinFlow Screenshot 3](https://raw.githubusercontent.com/Cindy3885/FinFlow-Accounting-Software/main/FF3.png)
+
+![FinFlow Screenshot 4](https://raw.githubusercontent.com/Cindy3885/FinFlow-Accounting-Software/main/FF4.png)
+
+![FinFlow Screenshot 5](https://raw.githubusercontent.com/Cindy3885/FinFlow-Accounting-Software/main/FF5.png)
+
+![FinFlow Screenshot 6](https://raw.githubusercontent.com/Cindy3885/FinFlow-Accounting-Software/main/FF6.png)
+
+![FinFlow Screenshot 7](https://raw.githubusercontent.com/Cindy3885/FinFlow-Accounting-Software/main/FF7.png)
+
+![FinFlow Screenshot 8](https://raw.githubusercontent.com/Cindy3885/FinFlow-Accounting-Software/main/FF8.png)
+
+![FinFlow Screenshot 9](https://raw.githubusercontent.com/Cindy3885/FinFlow-Accounting-Software/main/FF9.png)
+
+![FinFlow Screenshot 10](https://raw.githubusercontent.com/Cindy3885/FinFlow-Accounting-Software/main/FF10.png)
+
+---
+
+
 ## Contact
 
 © Cindy Swigelaar — [+27 66 230 9214](https://wa.me/27662309214) (WhatsApp)
