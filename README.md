@@ -4,7 +4,7 @@
 
 FinFlow is a free bookkeeping and accounting web app for small businesses in South Africa. It is built so that **anyone can use it, even if they know nothing about accounting.**
 
-**Live app:** [https://finflow.cindy-swig26.workers.dev/]
+**Live app: https://finflow.cindy-swig26.workers.dev/**
 
 ---
 
